@@ -1,0 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.welcome{
+  margin-top: 20%;
+  display: flex;
+  justify-content: center;
+}
+
+.login-container{
+  margin: 30px;
+  display: flex;
+  justify-content: flex-end;
+} 
+
+.login-title{
+  font-size: 30px;
+  font-weight: bold;
+  display: grid;
+  justify-content: center;
+  margin-top: 15%;
+
+}
+
+.container-login .form-login{
+  display: grid;
+  justify-content: center;
+
+}
